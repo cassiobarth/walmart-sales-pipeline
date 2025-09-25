@@ -1,0 +1,10 @@
+# Arquivos de saída gerados pelo script
+clean_data.csv
+agg_data.csv
+
+# Pastas de cache do Python
+__pycache__/
+
+# Arquivos de sistema operacional comuns
+.DS_Store
+Thumbs.db
